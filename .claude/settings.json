@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gcc --version)",
+      "PowerShell(gcc --version)",
+      "PowerShell($env:PATH -split ';')",
+      "Bash(\"C:\\\\msys64\\\\ucrt64\\\\bin\\\\gcc.exe\" --version)",
+      "PowerShell(Write-Output \"User PATH:\"; [Environment]::GetEnvironmentVariable\\(\"Path\",\"User\"\\); Write-Output \"---\"; Write-Output \"Machine PATH:\"; [Environment]::GetEnvironmentVariable\\(\"Path\",\"Machine\"\\))"
+    ]
+  }
+}
